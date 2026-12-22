@@ -111,3 +111,6 @@ figure{margin:0}figcaption{font-size:15px;line-height:1.45;margin-top:12px}
 .testata nav{gap:18px}.testata .ig{font-size:15px}.marchio{letter-spacing:.14em;gap:9px}
 }
 @media(max-width:520px){#quota~nav .ig:first-child{display:none}}
+.st-salti{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.st-salti a{display:flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid #fff;font-weight:700;text-decoration:none}.st-salti a:hover{background:#fff;color:#16131C}
+.st-parte{background:#16131C;color:#fff;padding-top:28px;scroll-margin-top:60px}.st-parte h2{font-size:clamp(30px,4.4vw,48px);padding:0 var(--g) 18px}
+@media(max-width:400px){.marchio{letter-spacing:.06em}.testata{gap:10px}.testata nav{gap:14px}}
