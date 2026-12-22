@@ -1,0 +1,1 @@
+# futagomag.github.io
