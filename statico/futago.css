@@ -174,3 +174,4 @@ html{scroll-padding-top:92px}body{background:#F1EFEB}
 @media(max-width:800px){.chicca{grid-template-columns:1fr}.chicca canvas{order:-1;height:270px;min-height:0}.chicca>div{padding:22px 20px 24px}.chicca output{min-height:1.4em}}
 @media(min-width:801px){.chicca canvas{-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%);mask-image:linear-gradient(90deg,transparent,#000 9%)}}
 @media(min-width:801px){.arc-apre{padding-top:84px;grid-template-columns:1fr minmax(0,min(48vw,calc(100svh - 120px)))}.arc-apre div{padding-top:28px;padding-bottom:28px}}
+@media(max-width:350px){.testata .ig{padding:0 6px;font-size:14px;white-space:nowrap}.testata .marchio{letter-spacing:.02em}}
